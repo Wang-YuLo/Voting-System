@@ -12,18 +12,14 @@
 
 | 時間 | 內容 |
 |---|---|
-| 2022 | 初版：上傳學生證照片，以 OpenCV + Tesseract OCR 辨識學號驗證身分 |
-| 2023 | 合作改版：Bootstrap 介面、後台頁面、gevent 部署；OCR 驗證停用（程式保留於 `module/`） |
+| 2022 | 初版：原本想讓使用者上傳學生證照片，用 Python 文字辨識（OpenCV + Tesseract OCR）驗證身分，但沒有成功做出來 |
+| 2023 | 合作改版：Bootstrap 介面、後台頁面、gevent 部署；改用姓名與學號登記（OCR 的嘗試保留於 `module/`） |
 
 ## 開發團隊
 
 高宇颺、劉耘志、王迒午
 
 原合作版本：[xiayu0424/NTUF-vote](https://github.com/xiayu0424/NTUF-vote)
-
-## 我負責的部分
-
-<!-- TODO：用兩三句寫下你做了什麼 -->
 
 ## 執行方式
 
