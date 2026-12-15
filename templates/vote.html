@@ -47,6 +47,9 @@
                             <input type="radio" name="people" value="2">&nbsp;不同意<br>
                             <input type="submit" value="確認投票" name="send" class="btn" style="padding: 7px 18px; border-radius: 10px; font-size: 18; background-color: #939d43; color: white;"></h4>
                         </form>
+                        {% elif voted == "3" %}
+                        <h4 style="color: #445b0b;">密鑰無效</h4>
+                        <p><a href="vote.html">點此返回</a></p>
                         {% elif voted == "1" %}
                         <h4 style="color: #445b0b;">投票成功</h4>
                         <p>請關閉離開頁面</p>

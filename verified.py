@@ -11,7 +11,7 @@ def verified(id,name,key):
     #     all_pic = cardverify.result(img)
     #     flag = idverify.verify(all_pic, id)
     #     if flag:
-    if id not in data['data'].keys() or name not in data['data'][str(id)]:
+    if id not in data['data']:
         data['data'][str(id)]={"name" : name , "password" : key}
         with open('data.json','w',encoding='utF8') as f:
                 json.dump(data,f,indent=4)

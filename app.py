@@ -64,6 +64,10 @@ def voting():
                     data = json.load(f)
             result = request.values.get('people')
             password = request.values.get('pass')
+            # 只接受登記時發出過的密鑰
+            issued = [voter["password"] for voter in data["data"].values()]
+            if(password not in issued):
+                return render_template('vote.html',voted='3')
             if(password in data["password"]):
                 return render_template('vote.html',voted='2')
             else:
