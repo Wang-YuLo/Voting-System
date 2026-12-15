@@ -1,5 +1,4 @@
 import json
-import cv2
 # import pytesseract
 # from module import black, median, idverify, white, cardverify, identity
 

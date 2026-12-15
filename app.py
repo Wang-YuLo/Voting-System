@@ -5,6 +5,7 @@ from crypt import rc4_algorithm
 import os
 import pathlib
 import json
+import shutil
 from gevent import monkey
 from gevent.pywsgi import WSGIServer
 monkey.patch_all()
@@ -14,6 +15,10 @@ UPLOAD_FOLDER = os.path.join(SRC_PATH, 'uploads')
 
 
 app = flask.Flask(__name__)
+
+# 第一次執行時，用範本建立資料檔
+if not os.path.exists('data.json'):
+    shutil.copy('data.example.json', 'data.json')
 
 @app.route("/")
 def home():

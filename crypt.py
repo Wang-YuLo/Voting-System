@@ -1,9 +1,10 @@
 from Crypto.Cipher import ARC4 as rc4cipher
 import base64
+import os
 
 
 def rc4_algorithm(encrypt_or_decrypt, data):
-    key1="demo-key"
+    key1=os.environ.get("VOTE_KEY", "demo-key")
     if encrypt_or_decrypt == "encrypt":
         key = bytes(key1, encoding='utf-8')
         enc = rc4cipher.new(key)
